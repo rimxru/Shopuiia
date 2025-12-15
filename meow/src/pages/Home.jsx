@@ -36,7 +36,7 @@ export default function Home() {
           <div className="hero-image animate-fadeIn">
             <div className="hero-product-showcase">
               <img 
-                src="/src/assets/products/1.png" 
+                src="/products/1.png" 
                 alt="Featured Product"
               />
               <div className="hero-glow"></div>
@@ -101,7 +101,7 @@ export default function Home() {
             </div>
             <div className="promo-image">
               <img 
-                src="/src/assets/products/12.png" 
+                src="/products/12.png" 
                 alt="Promotion"
               />
             </div>
